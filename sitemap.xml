@@ -1,153 +1,466 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://www.barley-hair-clinic.com/index.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>1.0</priority>
-    </url>
+    <!-- Barley Hair Transplant sitemap: 每个 URL 与页面自身 canonical 一一对应 -->
     <url>
         <loc>https://www.barley-hair-clinic.com/about.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.barley-hair-clinic.com/services.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <loc>https://www.barley-hair-clinic.com/are-you-a-candidate-for-a-hair-transplant.html</loc>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/technology.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/doctors.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/cases.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.9</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/faq.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/contact.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/hairline-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/hair-thickening.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/baldness-restoration.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/eyebrow-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/beard-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/body-hair-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.barley-hair-clinic.com/hair-loss-treatment.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <loc>https://www.barley-hair-clinic.com/cases.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/contact.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/doctors.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/eyebrow-transplant.html</loc>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.barley-hair-clinic.com/hair-care.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/minoxidil.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/finasteride.html</loc>
-        <lastmod>2026-04-24</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    <url>
-        <loc>https://www.barley-hair-clinic.com/male-hair-loss-guide.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <loc>https://www.barley-hair-clinic.com/faq.html</loc>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/female-hair-loss-guide.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
-        <loc>https://www.barley-hair-clinic.com/hair-transplant-cost.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <loc>https://www.barley-hair-clinic.com/finasteride.html</loc>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.9</priority>
+        <priority>0.7</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/fue-hair-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/fut-hair-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://www.barley-hair-clinic.com/no-shave-hair-transplant.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <loc>https://www.barley-hair-clinic.com/hair-care.html</loc>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-loss-treatment.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-thickening.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-beijing.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-changsha.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-changzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-chengdu.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-chongqing.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-cost.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-dalian.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-dongguan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-foshan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-fuzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-guangzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-hangzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-harbin.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-hefei.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-hong-kong.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-jinan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-kunming.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-kunshan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-meaning.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-nanchang.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-nanjing.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-nanning.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-nantong.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-near-me.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-ningbo.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-price.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://www.barley-hair-clinic.com/hair-transplant-process.html</loc>
-        <lastmod>2026-04-24</lastmod>
+        <lastmod>2026-12-31</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-qingdao.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-recovery-time.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-results-duration.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-shanghai.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-shenyang.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-shenzhen.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-suzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-taiwan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-taiyuan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-taizhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-tianjin.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-turkey.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-wenzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-wuhan.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-xiamen.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-xian.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-xuzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-yangzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hair-transplant-zhengzhou.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/hairline-transplant.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/how-does-a-hair-transplant-work.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/how-much-does-a-hair-transplant-cost.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/index.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/male-hair-loss-guide.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/minoxidil.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/no-shave-hair-transplant.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/services.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/technology.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/what-is-a-hair-transplant-surgery.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/how-much-does-a-hair-transplant-cost-in-china.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/how-much-do-3000-hair-grafts-cost.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/which-country-is-best-for-hair-transplants.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://www.barley-hair-clinic.com/how-much-do-10000-hair-grafts-cost.html</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
     </url>
 </urlset>
