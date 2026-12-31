@@ -125,6 +125,9 @@
                     const img = slide.querySelector('img');
                     if (img && selectedHeroes[index]) {
                         img.src = selectedHeroes[index];
+                        // 首屏第一张优先加载，其余轮播图延迟加载以提升打开速度
+                        img.loading = index === 0 ? 'eager' : 'lazy';
+                        if (index === 0) img.fetchPriority = 'high';
                     }
                 });
                 return;
@@ -185,9 +188,9 @@
                 const caption = beforeAfterCaptions[index % beforeAfterCaptions.length];
                 return `
                     <div class="gallery-item">
-                        <img src="${item.path}" alt="${item.type}">
+                        <img src="${item.path}" alt="${item.type}" loading="lazy" decoding="async">
                         <div class="gallery-overlay">
-                            <h4>${caption.title}</h4>
+                            <h3>${caption.title}</h3>
                             <p>${caption.desc}</p>
                         </div>
                     </div>
@@ -207,9 +210,9 @@
                 const caption = photoCaptions[index % photoCaptions.length];
                 return `
                     <div class="photo-item">
-                        <img src="${path}" alt="Patient Photo ${index + 1}">
+                        <img src="${path}" alt="Patient Photo ${index + 1}" loading="lazy" decoding="async">
                         <div class="photo-caption">
-                            <h4>${caption.title}</h4>
+                            <h3>${caption.title}</h3>
                             <p>${caption.desc}</p>
                         </div>
                     </div>
@@ -240,7 +243,7 @@
                     <div class="testimonial-author">
                         <div class="testimonial-avatar">${t.initials}</div>
                         <div class="testimonial-info">
-                            <h4>${t.name}</h4>
+                            <h3>${t.name}</h3>
                             <p><i class="fas fa-map-marker-alt"></i> ${t.country}</p>
                         </div>
                     </div>
@@ -260,9 +263,9 @@
                 const caption = hospitalCaptions[index % hospitalCaptions.length];
                 return `
                     <div class="hospital-item">
-                        <img src="${path}" alt="Hospital ${index + 1}">
+                        <img src="${path}" alt="Hospital ${index + 1}" loading="lazy" decoding="async">
                         <div class="hospital-caption">
-                            <h4>${caption.title}</h4>
+                            <h3>${caption.title}</h3>
                             <p>${caption.desc}</p>
                         </div>
                     </div>
